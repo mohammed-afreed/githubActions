@@ -25,4 +25,4 @@ jobs:
       steps:
 
          -name:display yml file
-         run: cat .github/workflows/first.yml 
+         run: cat first.yml 

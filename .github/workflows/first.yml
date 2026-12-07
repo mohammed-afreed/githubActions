@@ -4,7 +4,7 @@ name: my first workflow
 on: push
 
 jobs:
-   first-job:
+  first-job:
     runs-on: ubuntu-latest
 
     steps:
@@ -19,9 +19,10 @@ jobs:
 
       - name: read file
         run: cat README.md
-   second_job:
-      runs-on: ubuntu-latest
 
-      steps:
-         -name: display yml file
-          run: echo "hello world" 
+  second_job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: display yml file
+        run: echo "hello world"

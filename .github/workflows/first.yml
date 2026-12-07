@@ -23,6 +23,5 @@ jobs:
       runs-on: ubuntu-latest
 
       steps:
-
-         -name:display yml file
+         -name: display yml file
           run: echo "hello world" 

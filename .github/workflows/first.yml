@@ -25,4 +25,4 @@ jobs:
       steps:
 
          -name:display yml file
-         run: cat first.yml 
+         run: echo "hello world" 

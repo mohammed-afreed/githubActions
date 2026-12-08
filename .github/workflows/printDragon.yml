@@ -1,0 +1,17 @@
+name: print dragon
+
+on: push
+
+jobs: 
+
+    print dragon:
+
+        runs-on: ubuntu-latest
+
+        steps:
+
+            - name: download repo
+              uses: actions/checkout@v4
+
+            - name: print dragon
+              run: cat dragon.txt

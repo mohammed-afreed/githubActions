@@ -4,7 +4,7 @@ on: push
 
 jobs: 
 
-    print dragon:
+    print_dragon:
 
         runs-on: ubuntu-latest
 

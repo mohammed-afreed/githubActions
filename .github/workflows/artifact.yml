@@ -12,21 +12,21 @@ jobs:
               run: echo "hello from the created file" > sample.txt
 
             - name: upload_file
-              uses: actions/upload-artifact
+              uses: actions/upload-artifact@v4
               with:
                 name: my-file
                 path: sample.txt
 
     download_file:
-        
+        needs: create_file
         runs-on: ubuntu-latest
 
         steps:
             - name: download file
-              uses: actions/download-artifact
+              uses: actions/download-artifact@v4
               with:
                 name: my-file
 
             - name: display_file
-              run: cat my-file
+              run: cat sample.txt
 

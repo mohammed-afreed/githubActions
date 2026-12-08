@@ -1,0 +1,23 @@
+name: running a script
+
+on: push
+
+jobs: 
+     
+    downloadrepo: 
+        runs-on: ubuntu-latest
+
+        steps:
+            -name: download the repo
+             uses: action/checkout@v4
+
+            -name: list the file
+             run: ls
+
+    runScript:
+        needs: downloadrepo
+        runs-on: ubuntu-latest
+
+        steps:
+            -name: running
+             run: ./script.sh

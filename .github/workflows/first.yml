@@ -13,7 +13,7 @@ jobs:
 
       - name: welcome-message
         run: |
-             echo "my first github actions job"
+              echo "my first github actions job"
               ls
               cat README.md
 

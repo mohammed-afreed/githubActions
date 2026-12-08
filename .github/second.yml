@@ -1,0 +1,6 @@
+name: myown workflow
+
+on: push
+
+jobs:
+   

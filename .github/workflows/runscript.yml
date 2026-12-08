@@ -8,10 +8,10 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-            -name: download the repo
-             use: action/checkout@v4
+            - name: download the repo
+             use: actions/checkout@v4
 
-            -name: list the file
+            - name: list the file
              run: ls
 
     runScript:
@@ -19,5 +19,12 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-            -name: running
+
+            - name: download the repo
+             use: actions/checkout@v4
+            
+            - name: give read permission
+               run: chmod +x ./script.sh
+
+            - name: running
              run: ./script.sh

@@ -9,10 +9,10 @@ jobs:
 
         steps:
             - name: download the repo
-             use: actions/checkout@v4
+              uses: actions/checkout@v4
 
             - name: list the file
-             run: ls
+              run: ls
 
     runScript:
         needs: downloadrepo
@@ -21,10 +21,10 @@ jobs:
         steps:
 
             - name: download the repo
-             use: actions/checkout@v4
+              uses: actions/checkout@v4
             
             - name: give read permission
-               run: chmod +x ./script.sh
+              run: chmod +x ./script.sh
 
             - name: running
-             run: ./script.sh
+              run: ./script.sh

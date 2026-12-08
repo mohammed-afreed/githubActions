@@ -14,7 +14,7 @@ jobs:
               run: echo "hello from the created file" > sample.txt
 
             -  name: display repo name
-               run: echo "this file name is ${{REPO_NAME}}" 
+               run: echo "this file name is $REPO_NAME" 
 
             - name: upload_file
               uses: actions/upload-artifact@v4

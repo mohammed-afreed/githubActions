@@ -1,0 +1,32 @@
+name: create and reuse the same file
+
+on: push
+
+jobs:
+
+    create_file:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: create_file
+              run: echo "hello from the created file" > sample.txt
+
+            - name: upload_file
+              uses: actions/upload-artifact
+              with:
+                name: my-file
+                path: sample.txt
+
+    download_file:
+        
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: download file
+              uses: actions/download-artifact
+              with:
+                name: my-file
+
+            - name: display_file
+              run: cat my-file
+

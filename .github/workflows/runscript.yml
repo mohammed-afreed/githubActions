@@ -9,7 +9,7 @@ jobs:
 
         steps:
             -name: download the repo
-             uses: action/checkout@v4
+             use: action/checkout@v4
 
             -name: list the file
              run: ls
